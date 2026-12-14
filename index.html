@@ -818,7 +818,7 @@ function verdictCard(who, decision, line, paidColor) {
 
 // Hosted copy (GitHub Pages) has no backend: read saved results, disable live agent calls.
 const STATIC = !!window.TRIPWIRE_STATIC;
-const LIVE_ONLY = "Live agent runs need the Python server: clone the repo and run it locally (see TRIPWIRE.md).";
+const LIVE_ONLY = "Live agent runs need the Python server: this public demo shows saved runs only.";
 
 async function send() {
   if (STATIC) { $("a-status").textContent = LIVE_ONLY; return; }
